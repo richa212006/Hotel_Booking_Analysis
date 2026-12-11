@@ -5,13 +5,13 @@ An Exploratory Data Analysis (EDA) of hotel booking data to understand booking t
 The analysis compares City Hotel and Resort Hotel bookings to identify monthly booking patterns, popular room types, market segments, and customer preferences.
 
 # Dataset
--hotel type
--booking status
--arrival dates
--ADR
--market segment
--room type
--customer type
+- hotel type
+- booking status
+- arrival dates
+- ADR
+- market segment
+- room type
+- customer type
 
 # Tools & Technologies Used
 - Python
