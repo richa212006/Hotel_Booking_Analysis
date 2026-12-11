@@ -42,3 +42,6 @@ The complete analysis is available in the Google Colab Notebook:
 2. Upload the "hotel_booking.csv" dataset.
 3. Run the cells from top to bottom.
 
+# Requirements
+Install dependencies using:
+```dash
